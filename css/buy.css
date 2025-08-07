@@ -1,0 +1,67 @@
+/* Espaçamento entre seções */
+main > section {
+  background: var(--branco);
+  border-radius: var(--borda-radius);
+  box-shadow: 0 2px 12px rgba(76, 175, 80, 0.07);
+  padding: 2rem 1rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Títulos das seções */
+main h2 {
+  color: var(--laranja);
+  font-family: var(--fonte-titulo);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Títulos das subcategorias */
+main h3 {
+  color: var(--verde-principal);
+  font-size: 1.3rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Cards de produto */
+.card {
+  border: 1.5px solid var(--verde-claro);
+  border-radius: var(--borda-radius);
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.08);
+  transition: box-shadow 0.2s, transform 0.2s;
+  padding-bottom: 1rem;
+}
+.card:hover {
+  box-shadow: 0 6px 24px rgba(255, 152, 0, 0.13);
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--laranja);
+}
+
+/* Imagens dos produtos */
+.card img {
+  max-width: 120px;
+  max-height: 120px;
+  margin: 0 auto 1rem auto;
+  border-radius: 6px;
+  object-fit: cover;
+  background: var(--cinza-fundo);
+  box-shadow: 0 1px 4px rgba(76, 175, 80, 0.07);
+}
+
+/* Botão de compra */
+.card .btn {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Responsividade extra para subcategorias */
+@media (max-width: 768px) {
+  .row.g-4 > .col-12 {
+    margin-bottom: 1.5rem;
+  }
+  main h2 {
+    font-size: 1.3rem;
+  }
+}

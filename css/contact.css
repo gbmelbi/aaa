@@ -1,0 +1,14 @@
+.card {
+  border: 2px solid var(--verde-claro);
+}
+.card h1 {
+  color: var(--verde-principal);
+}
+.btn {
+  background: var(--laranja);
+  color: var(--branco);
+  font-weight: bold;
+}
+.btn:hover {
+  background: var(--verde-principal);
+}
